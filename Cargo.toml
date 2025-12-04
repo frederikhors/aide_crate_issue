@@ -1,0 +1,31 @@
+[package]
+name = "aide_crate_issue"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+aide = { version = "0.15.1", features = [
+    "redoc",
+    "swagger",
+    "scalar",
+    "axum",
+    "axum-json",
+    "macros",
+] }
+axum = { version = "0.8.7", features = [
+    "tokio",
+    "query",
+    "json",
+    "http1",
+    "macros",
+] }
+schemars = { version = "1.1.0" }
+serde = { version = "1.0.228" }
+serde_json = { version = "1.0.145" }
+tokio = { version = "1.48.0", features = [
+    "signal",
+    "macros",
+    "process",
+    "rt-multi-thread",
+] }
+uuid = { version = "1.19.0", features = ["v7", "std"] }
