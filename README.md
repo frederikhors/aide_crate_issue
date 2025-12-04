@@ -1,0 +1,1 @@
+Reproduction for https://github.com/tamasfe/aide/issues/265.
